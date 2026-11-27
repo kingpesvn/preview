@@ -310,6 +310,34 @@
     "pages": 5
   },
   {
+    "id": "auto/au-261114-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "de",
+        "lang": "de"
+      }
+    ],
+    "thumbs": [
+      "de",
+      "us",
+      "default"
+    ],
+    "code": "AU-261114-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-14",
+    "name": {
+      "vi": "Showroom ô tô cũ",
+      "en": "Used car dealer"
+    },
+    "category": "auto",
+    "pages": 4
+  },
+  {
     "id": "beauty/bt-260927-01",
     "repo": "preview",
     "markets": [
@@ -500,6 +528,34 @@
     "pages": 77
   },
   {
+    "id": "beauty/bt-261127-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "BT-261127-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-27",
+    "name": {
+      "vi": "Tiệm nước hoa",
+      "en": "Perfume store"
+    },
+    "category": "beauty",
+    "pages": 68
+  },
+  {
     "id": "community/cm-261025-01",
     "repo": "preview",
     "markets": [
@@ -564,6 +620,34 @@
     },
     "category": "community",
     "pages": 5
+  },
+  {
+    "id": "community/cm-261127-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "id",
+        "lang": "id"
+      }
+    ],
+    "thumbs": [
+      "id",
+      "us",
+      "default"
+    ],
+    "code": "CM-261127-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-27",
+    "name": {
+      "vi": "Quỹ từ thiện",
+      "en": "Charity & nonprofit"
+    },
+    "category": "community",
+    "pages": 4
   },
   {
     "id": "education/ed-261013-01",
@@ -989,6 +1073,34 @@
     "pages": 4
   },
   {
+    "id": "farm/fm-261121-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "th",
+        "lang": "th"
+      }
+    ],
+    "thumbs": [
+      "th",
+      "us",
+      "default"
+    ],
+    "code": "FM-261121-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-21",
+    "name": {
+      "vi": "Đặc sản vùng miền",
+      "en": "Regional specialty foods"
+    },
+    "category": "farm",
+    "pages": 4
+  },
+  {
     "id": "fashion/fs-261003-01",
     "repo": "preview",
     "markets": [
@@ -1399,6 +1511,62 @@
     },
     "category": "fitness",
     "pages": 5
+  },
+  {
+    "id": "fitness/ft-261114-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "FT-261114-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-14",
+    "name": {
+      "vi": "Đồ cắm trại, dã ngoại",
+      "en": "Camping gear store"
+    },
+    "category": "fitness",
+    "pages": 4
+  },
+  {
+    "id": "fitness/ft-261120-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "kr",
+        "lang": "ko"
+      }
+    ],
+    "thumbs": [
+      "kr",
+      "us",
+      "default"
+    ],
+    "code": "FT-261120-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-20",
+    "name": {
+      "vi": "Dance studio",
+      "en": "Dance studio"
+    },
+    "category": "fitness",
+    "pages": 4
   },
   {
     "id": "food/fd-260927-01",
@@ -1927,6 +2095,146 @@
     "pages": 5
   },
   {
+    "id": "home/hs-261114-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ae",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ae",
+      "us",
+      "default"
+    ],
+    "code": "HS-261114-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-14",
+    "name": {
+      "vi": "Sửa điện lạnh",
+      "en": "HVAC repair"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261114-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "HS-261114-02-v1.0",
+    "version": "1.0",
+    "released": "2026-11-14",
+    "name": {
+      "vi": "Thợ điện nước",
+      "en": "Plumber & electrician"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261120-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "HS-261120-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-20",
+    "name": {
+      "vi": "Chống thấm, lợp mái",
+      "en": "Roofing & waterproofing"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261121-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "HS-261121-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-21",
+    "name": {
+      "vi": "Sơn nhà",
+      "en": "House painting"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261126-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "th",
+        "lang": "th"
+      }
+    ],
+    "thumbs": [
+      "th",
+      "us",
+      "default"
+    ],
+    "code": "HS-261126-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-26",
+    "name": {
+      "vi": "Diệt côn trùng",
+      "en": "Pest control"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
     "id": "industry/ib-261024-01",
     "repo": "preview",
     "markets": [
@@ -1991,6 +2299,34 @@
     },
     "category": "industry",
     "pages": 5
+  },
+  {
+    "id": "industry/ib-261126-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "cn",
+        "lang": "zh"
+      }
+    ],
+    "thumbs": [
+      "cn",
+      "us",
+      "default"
+    ],
+    "code": "IB-261126-01-v1.0",
+    "version": "1.0",
+    "released": "2026-11-26",
+    "name": {
+      "vi": "Nhà máy sản xuất nhỏ",
+      "en": "Small manufacturer"
+    },
+    "category": "industry",
+    "pages": 4
   },
   {
     "id": "interior/in-261016-01",
