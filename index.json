@@ -127,6 +127,90 @@
     "pages": 5
   },
   {
+    "id": "arts/ar-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "AR-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Khu vui chơi: bạt nhún, mini golf",
+      "en": "Trampoline park & mini golf"
+    },
+    "category": "arts",
+    "pages": 4
+  },
+  {
+    "id": "arts/ar-261231-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "AR-261231-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Phòng tranh, gallery",
+      "en": "Art gallery"
+    },
+    "category": "arts",
+    "pages": 4
+  },
+  {
+    "id": "arts/ar-261231-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "jp",
+        "lang": "ja"
+      }
+    ],
+    "thumbs": [
+      "jp",
+      "us",
+      "default"
+    ],
+    "code": "AR-261231-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Sân bowling",
+      "en": "Bowling alley"
+    },
+    "category": "arts",
+    "pages": 4
+  },
+  {
     "id": "auto/au-261011-01",
     "repo": "preview",
     "markets": [
@@ -333,6 +417,62 @@
     "name": {
       "vi": "Showroom ô tô cũ",
       "en": "Used car dealer"
+    },
+    "category": "auto",
+    "pages": 4
+  },
+  {
+    "id": "auto/au-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "pl",
+        "lang": "pl"
+      }
+    ],
+    "thumbs": [
+      "pl",
+      "us",
+      "default"
+    ],
+    "code": "AU-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Rửa xe, chăm sóc xe",
+      "en": "Car wash & detailing"
+    },
+    "category": "auto",
+    "pages": 4
+  },
+  {
+    "id": "auto/au-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "de",
+        "lang": "de"
+      }
+    ],
+    "thumbs": [
+      "de",
+      "us",
+      "default"
+    ],
+    "code": "AU-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Đồng sơn ô tô",
+      "en": "Auto body shop"
     },
     "category": "auto",
     "pages": 4
@@ -556,6 +696,156 @@
     "pages": 68
   },
   {
+    "id": "coach/co-261211-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "CO-261211-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Coach cuộc sống, kinh doanh",
+      "en": "Life & business coach"
+    },
+    "category": "coach",
+    "pages": 4
+  },
+  {
+    "id": "coach/co-261211-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "CO-261211-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Tác giả, nhà văn",
+      "en": "Author"
+    },
+    "category": "coach",
+    "pages": 4
+  },
+  {
+    "id": "coach/co-261218-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "CO-261218-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Podcast",
+      "en": "Podcast"
+    },
+    "category": "coach",
+    "pages": 4
+  },
+  {
+    "id": "coach/co-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ph",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ph",
+      "us",
+      "default"
+    ],
+    "code": "CO-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Trợ lý ảo",
+      "en": "Virtual assistant"
+    },
+    "category": "coach",
+    "pages": 4
+  },
+  {
+    "id": "coach/co-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "sg",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "sg",
+      "us",
+      "default"
+    ],
+    "code": "CO-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Diễn giả",
+      "en": "Keynote speaker",
+      "ja": "講演者・スピーカー",
+      "ko": "강연자",
+      "zh": "演讲嘉宾",
+      "th": "วิทยากร",
+      "id": "Pembicara",
+      "es": "Conferenciante",
+      "fr": "Conférencier",
+      "de": "Redner & Keynote-Speaker",
+      "pt": "Palestrante",
+      "ru": "Спикер"
+    },
+    "category": "coach",
+    "pages": 4
+  },
+  {
     "id": "community/cm-261025-01",
     "repo": "preview",
     "markets": [
@@ -645,6 +935,158 @@
     "name": {
       "vi": "Quỹ từ thiện",
       "en": "Charity & nonprofit"
+    },
+    "category": "community",
+    "pages": 4
+  },
+  {
+    "id": "community/cm-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "CM-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Trại cứu hộ động vật",
+      "en": "Animal rescue & shelter",
+      "ja": "保護犬・保護猫の譲渡団体",
+      "ko": "동물 구조·보호소",
+      "zh": "动物救助站",
+      "th": "ศูนย์ช่วยเหลือสัตว์",
+      "id": "Shelter penyelamatan hewan",
+      "es": "Protectora de animales",
+      "fr": "Refuge pour animaux",
+      "de": "Tierheim & Tierschutzverein",
+      "pt": "Abrigo de animais",
+      "ru": "Приют для животных"
+    },
+    "category": "community",
+    "pages": 4
+  },
+  {
+    "id": "community/cm-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "CM-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Ngân hàng thực phẩm",
+      "en": "Food bank & pantry",
+      "ja": "フードバンク",
+      "ko": "푸드뱅크",
+      "zh": "食物银行",
+      "th": "ธนาคารอาหาร",
+      "id": "Bank makanan",
+      "es": "Banco de alimentos",
+      "fr": "Banque alimentaire",
+      "de": "Tafel & Lebensmittelbank",
+      "pt": "Banco de alimentos",
+      "ru": "Продовольственный банк"
+    },
+    "category": "community",
+    "pages": 4
+  },
+  {
+    "id": "community/cm-261229-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "CM-261229-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Hội cư dân (HOA)",
+      "en": "Homeowners association (HOA)",
+      "ja": "自治会・管理組合（HOA）",
+      "ko": "주민회·입주자 협회(HOA)",
+      "zh": "业主协会（HOA）",
+      "th": "นิติบุคคลหมู่บ้าน (HOA)",
+      "id": "Asosiasi warga perumahan (HOA)",
+      "es": "Asociación de propietarios (HOA)",
+      "fr": "Association de propriétaires (HOA)",
+      "de": "Eigentümergemeinschaft (HOA)",
+      "pt": "Associação de moradores (HOA)",
+      "ru": "Ассоциация домовладельцев (HOA)"
+    },
+    "category": "community",
+    "pages": 4
+  },
+  {
+    "id": "community/cm-261229-04",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "CM-261229-04-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Hội phụ huynh (PTA)",
+      "en": "PTA / parent association",
+      "ja": "PTA・保護者会",
+      "ko": "학부모회 (PTA)",
+      "zh": "家长教师会 (PTA)",
+      "th": "สมาคมผู้ปกครองและครู",
+      "id": "Komite sekolah (PTA)",
+      "es": "Asociación de padres (AMPA)",
+      "fr": "Association de parents d’élèves",
+      "de": "Elternverein",
+      "pt": "Associação de pais e mestres",
+      "ru": "Родительский комитет"
     },
     "category": "community",
     "pages": 4
@@ -805,6 +1247,62 @@
     "pages": 5
   },
   {
+    "id": "education/ed-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "jp",
+        "lang": "ja"
+      }
+    ],
+    "thumbs": [
+      "jp",
+      "us",
+      "default"
+    ],
+    "code": "ED-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Lớp nhạc, piano",
+      "en": "Piano & music lessons"
+    },
+    "category": "education",
+    "pages": 4
+  },
+  {
+    "id": "education/ed-261231-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "ED-261231-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Lớp vẽ, học mỹ thuật",
+      "en": "Art classes & painting studio"
+    },
+    "category": "education",
+    "pages": 4
+  },
+  {
     "id": "events/ev-261009-01",
     "repo": "preview",
     "markets": [
@@ -913,6 +1411,62 @@
     "name": {
       "vi": "Phụ kiện cô dâu",
       "en": "Bridal accessories"
+    },
+    "category": "events",
+    "pages": 4
+  },
+  {
+    "id": "events/ev-261218-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "mx",
+        "lang": "es"
+      }
+    ],
+    "thumbs": [
+      "mx",
+      "us",
+      "default"
+    ],
+    "code": "EV-261218-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Cho thuê đồ tiệc, nhà hơi",
+      "en": "Party rentals"
+    },
+    "category": "events",
+    "pages": 4
+  },
+  {
+    "id": "events/ev-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "EV-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Photo booth rental",
+      "en": "Photo booth rental"
     },
     "category": "events",
     "pages": 4
@@ -1101,6 +1655,34 @@
     "pages": 4
   },
   {
+    "id": "farm/fm-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "FM-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Tiệm thịt halal",
+      "en": "Halal butcher shop"
+    },
+    "category": "farm",
+    "pages": 4
+  },
+  {
     "id": "fashion/fs-261003-01",
     "repo": "preview",
     "markets": [
@@ -1257,6 +1839,34 @@
     },
     "category": "fashion",
     "pages": 4
+  },
+  {
+    "id": "fashion/fs-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "in",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "in",
+      "us",
+      "default"
+    ],
+    "code": "FS-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Tiệm trang sức",
+      "en": "Jewelry store"
+    },
+    "category": "fashion",
+    "pages": 28
   },
   {
     "id": "fitness/ft-261011-01",
@@ -1569,6 +2179,34 @@
     "pages": 4
   },
   {
+    "id": "fitness/ft-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "jp",
+        "lang": "ja"
+      }
+    ],
+    "thumbs": [
+      "jp",
+      "us",
+      "default"
+    ],
+    "code": "FT-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Tiệm đồ câu cá",
+      "en": "Bait & tackle shop"
+    },
+    "category": "fitness",
+    "pages": 4
+  },
+  {
     "id": "food/fd-260927-01",
     "repo": "preview",
     "markets": [
@@ -1868,6 +2506,278 @@
     "name": {
       "vi": "Quán ramen",
       "en": "Ramen shop"
+    },
+    "category": "food",
+    "pages": 4
+  },
+  {
+    "id": "food/fd-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "vn",
+        "lang": "vi"
+      },
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "cn",
+        "lang": "zh"
+      }
+    ],
+    "thumbs": [
+      "cn",
+      "us",
+      "vn",
+      "default"
+    ],
+    "code": "FD-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Bánh kẹo, mứt Tết",
+      "en": "Lunar New Year sweets"
+    },
+    "category": "food",
+    "pages": 5
+  },
+  {
+    "id": "food/fd-261211-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "be",
+        "lang": "nl"
+      }
+    ],
+    "thumbs": [
+      "be",
+      "us",
+      "default"
+    ],
+    "code": "FD-261211-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Tiệm sô-cô-la",
+      "en": "Chocolate shop"
+    },
+    "category": "food",
+    "pages": 60
+  },
+  {
+    "id": "food/fd-261218-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "vn",
+        "lang": "vi"
+      },
+      {
+        "id": "ph",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ph",
+      "us",
+      "vn",
+      "default"
+    ],
+    "code": "FD-261218-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Bánh kem làm tại nhà, nhận đặt theo đơn",
+      "en": "Custom cakes, home bakery"
+    },
+    "category": "food",
+    "pages": 5
+  },
+  {
+    "id": "food/fd-261218-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "FD-261218-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Thịt hun khói BBQ kiểu Mỹ",
+      "en": "BBQ smokehouse"
+    },
+    "category": "food",
+    "pages": 4
+  },
+  {
+    "id": "food/fd-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "it",
+        "lang": "it"
+      }
+    ],
+    "thumbs": [
+      "it",
+      "us",
+      "default"
+    ],
+    "code": "FD-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Tiệm bánh mì kẹp deli",
+      "en": "Deli & sandwich shop",
+      "ja": "デリ＆サンドイッチ店",
+      "ko": "델리·샌드위치 가게",
+      "zh": "熟食三明治店",
+      "th": "ร้านเดลีและแซนด์วิช",
+      "id": "Toko deli & sandwich",
+      "es": "Charcutería y sándwiches",
+      "fr": "Deli et sandwicherie",
+      "de": "Deli & Sandwichladen",
+      "pt": "Deli e sanduicheria",
+      "ru": "Деликатесы и сэндвичи"
+    },
+    "category": "food",
+    "pages": 40
+  },
+  {
+    "id": "food/fd-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "FD-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Đầu bếp riêng tại nhà (personal chef)",
+      "en": "Personal chef"
+    },
+    "category": "food",
+    "pages": 4
+  },
+  {
+    "id": "food/fd-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "fr",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "fr",
+      "us",
+      "default"
+    ],
+    "code": "FD-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Vườn nho & hầm rượu",
+      "en": "Winery & vineyard"
+    },
+    "category": "food",
+    "pages": 4
+  },
+  {
+    "id": "food/fd-261231-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "jp",
+        "lang": "ja"
+      }
+    ],
+    "thumbs": [
+      "jp",
+      "us",
+      "default"
+    ],
+    "code": "FD-261231-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Quán sushi",
+      "en": "Sushi restaurant"
+    },
+    "category": "food",
+    "pages": 4
+  },
+  {
+    "id": "food/fd-261231-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "it",
+        "lang": "it"
+      }
+    ],
+    "thumbs": [
+      "it",
+      "us",
+      "default"
+    ],
+    "code": "FD-261231-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Tiệm kem gelato",
+      "en": "Gelato & ice cream shop"
     },
     "category": "food",
     "pages": 4
@@ -2235,6 +3145,296 @@
     "pages": 4
   },
   {
+    "id": "home/hs-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "de",
+        "lang": "de"
+      }
+    ],
+    "thumbs": [
+      "de",
+      "us",
+      "default"
+    ],
+    "code": "HS-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Thợ khóa",
+      "en": "Locksmith"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261211-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "HS-261211-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Chăm cỏ, cắt cỏ",
+      "en": "Lawn care & mowing"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261211-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "HS-261211-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Thợ đa năng (handyman)",
+      "en": "Handyman"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261218-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ae",
+        "lang": "ar"
+      }
+    ],
+    "thumbs": [
+      "ae",
+      "us",
+      "default"
+    ],
+    "code": "HS-261218-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Giặt thảm, ghế sofa",
+      "en": "Carpet & upholstery cleaning"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261218-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "HS-261218-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Rửa áp lực (pressure washing)",
+      "en": "Pressure washing"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261218-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "fr"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "HS-261218-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Dọn đồ bỏ, rác cồng kềnh",
+      "en": "Junk removal"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "mx",
+        "lang": "es"
+      }
+    ],
+    "thumbs": [
+      "mx",
+      "us",
+      "default"
+    ],
+    "code": "HS-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Sửa thiết bị gia dụng",
+      "en": "Appliance repair"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "HS-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Cửa gara",
+      "en": "Garage doors"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261229-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "HS-261229-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Cắt tỉa, đốn cây",
+      "en": "Tree service",
+      "ja": "樹木の剪定・伐採",
+      "ko": "나무 전정·벌목",
+      "zh": "树木修剪与砍伐",
+      "th": "ตัดแต่งและโค่นต้นไม้",
+      "id": "Jasa pangkas & tebang pohon",
+      "es": "Poda y tala de árboles",
+      "fr": "Élagage et abattage",
+      "de": "Baumpflege & Fällung",
+      "pt": "Poda e corte de árvores",
+      "ru": "Обрезка и спил деревьев"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
+    "id": "home/hs-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "HS-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Vệ sinh hồ bơi",
+      "en": "Pool cleaning service"
+    },
+    "category": "home",
+    "pages": 4
+  },
+  {
     "id": "industry/ib-261024-01",
     "repo": "preview",
     "markets": [
@@ -2324,6 +3524,34 @@
     "name": {
       "vi": "Nhà máy sản xuất nhỏ",
       "en": "Small manufacturer"
+    },
+    "category": "industry",
+    "pages": 4
+  },
+  {
+    "id": "industry/ib-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "IB-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Công ty bảo vệ",
+      "en": "Security guard company"
     },
     "category": "industry",
     "pages": 4
@@ -2482,6 +3710,128 @@
     },
     "category": "interior",
     "pages": 44
+  },
+  {
+    "id": "interior/in-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "de",
+        "lang": "de"
+      }
+    ],
+    "thumbs": [
+      "de",
+      "us",
+      "default"
+    ],
+    "code": "IN-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Thiết bị năng lượng mặt trời",
+      "en": "Solar equipment store"
+    },
+    "category": "interior",
+    "pages": 59
+  },
+  {
+    "id": "interior/in-261218-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "IN-261218-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-18",
+    "name": {
+      "vi": "Thầu xây dựng, sửa nhà lớn",
+      "en": "General contractor & remodeling"
+    },
+    "category": "interior",
+    "pages": 4
+  },
+  {
+    "id": "interior/in-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "nz",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "nz",
+      "us",
+      "default"
+    ],
+    "code": "IN-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Làm hàng rào, sàn gỗ",
+      "en": "Fence & deck builder",
+      "ja": "フェンス・ウッドデッキ施工",
+      "ko": "울타리·데크 시공",
+      "zh": "围栏与木平台施工",
+      "th": "รับทำรั้วและพื้นระเบียง",
+      "id": "Jasa pagar & dek kayu",
+      "es": "Cercas y terrazas",
+      "fr": "Clôtures et terrasses",
+      "de": "Zaun- und Terrassenbau",
+      "pt": "Cercas e decks",
+      "ru": "Заборы и террасы"
+    },
+    "category": "interior",
+    "pages": 4
+  },
+  {
+    "id": "interior/in-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "it",
+        "lang": "it"
+      }
+    ],
+    "thumbs": [
+      "it",
+      "us",
+      "default"
+    ],
+    "code": "IN-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Interior designer",
+      "en": "Interior designer"
+    },
+    "category": "interior",
+    "pages": 4
   },
   {
     "id": "legal/lg-261022-01",
@@ -2695,6 +4045,34 @@
     "pages": 4
   },
   {
+    "id": "pets/pt-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "PT-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Dắt chó đi dạo & trông thú cưng",
+      "en": "Dog walking & pet sitting"
+    },
+    "category": "pets",
+    "pages": 4
+  },
+  {
     "id": "photo/ph-261014-01",
     "repo": "preview",
     "markets": [
@@ -2779,6 +4157,34 @@
     "name": {
       "vi": "Nhiếp ảnh gia cưới",
       "en": "Wedding photographer"
+    },
+    "category": "photo",
+    "pages": 4
+  },
+  {
+    "id": "photo/ph-261211-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "jp",
+        "lang": "ja"
+      }
+    ],
+    "thumbs": [
+      "jp",
+      "us",
+      "default"
+    ],
+    "code": "PH-261211-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-11",
+    "name": {
+      "vi": "Studio ảnh thẻ, in ảnh",
+      "en": "Passport photo & print studio"
     },
     "category": "photo",
     "pages": 4
@@ -2876,6 +4282,34 @@
     },
     "category": "portfolio",
     "pages": 5
+  },
+  {
+    "id": "portfolio/pf-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ph",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ph",
+      "us",
+      "default"
+    ],
+    "code": "PF-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Thiết kế đồ họa tự do",
+      "en": "Freelance graphic designer"
+    },
+    "category": "portfolio",
+    "pages": 4
   },
   {
     "id": "realty/re-261022-01",
@@ -2998,6 +4432,100 @@
     },
     "category": "realty",
     "pages": 5
+  },
+  {
+    "id": "realty/re-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "RE-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Kiểm định nhà (home inspector)",
+      "en": "Home inspector"
+    },
+    "category": "realty",
+    "pages": 4
+  },
+  {
+    "id": "realty/re-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "RE-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Công ty xây nhà",
+      "en": "Home builder",
+      "ja": "注文住宅・工務店",
+      "ko": "주택 건설사",
+      "zh": "住宅建造商",
+      "th": "บริษัทรับสร้างบ้าน",
+      "id": "Kontraktor bangun rumah",
+      "es": "Constructora de casas",
+      "fr": "Constructeur de maisons",
+      "de": "Bauträger für Einfamilienhäuser",
+      "pt": "Construtora de casas",
+      "ru": "Строительство домов"
+    },
+    "category": "realty",
+    "pages": 4
+  },
+  {
+    "id": "realty/re-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "gb",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "gb",
+      "us",
+      "default"
+    ],
+    "code": "RE-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Kho chứa đồ cho thuê",
+      "en": "Self storage"
+    },
+    "category": "realty",
+    "pages": 4
   },
   {
     "id": "retail/rt-260927-01",
@@ -3346,6 +4874,34 @@
     "pages": 5
   },
   {
+    "id": "tech/tc-261210-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ae",
+        "lang": "ar"
+      }
+    ],
+    "thumbs": [
+      "ae",
+      "us",
+      "default"
+    ],
+    "code": "TC-261210-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-10",
+    "name": {
+      "vi": "Sửa máy tính, IT",
+      "en": "Computer repair & IT"
+    },
+    "category": "tech",
+    "pages": 4
+  },
+  {
     "id": "travel/tr-261009-01",
     "repo": "preview",
     "markets": [
@@ -3535,6 +5091,158 @@
     "name": {
       "vi": "Trung tâm lặn biển",
       "en": "Dive center"
+    },
+    "category": "travel",
+    "pages": 4
+  },
+  {
+    "id": "travel/tr-261229-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ca",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ca",
+      "us",
+      "default"
+    ],
+    "code": "TR-261229-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Bãi cắm trại RV",
+      "en": "RV park & campground",
+      "ja": "RVパーク・オートキャンプ場",
+      "ko": "RV 파크·캠핑장",
+      "zh": "房车营地",
+      "th": "ลานจอดรถบ้าน RV และแคมป์",
+      "id": "Taman RV & bumi perkemahan",
+      "es": "Parque de autocaravanas y camping",
+      "fr": "Camping et aire de camping-cars",
+      "de": "Wohnmobilpark & Campingplatz",
+      "pt": "Camping para motorhomes",
+      "ru": "RV-парк и кемпинг"
+    },
+    "category": "travel",
+    "pages": 4
+  },
+  {
+    "id": "travel/tr-261229-02",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "au",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "au",
+      "us",
+      "default"
+    ],
+    "code": "TR-261229-02-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Tàu câu cá thuê",
+      "en": "Fishing charter",
+      "ja": "釣り船・遊漁船",
+      "ko": "낚시 배 투어",
+      "zh": "钓鱼包船",
+      "th": "เรือตกปลาเช่าเหมา",
+      "id": "Sewa kapal mancing",
+      "es": "Barco de pesca chárter",
+      "fr": "Sorties de pêche en mer",
+      "de": "Angelcharter",
+      "pt": "Pesca embarcada",
+      "ru": "Рыболовный чартер"
+    },
+    "category": "travel",
+    "pages": 4
+  },
+  {
+    "id": "travel/tr-261229-03",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "ph",
+        "lang": "en"
+      }
+    ],
+    "thumbs": [
+      "ph",
+      "us",
+      "default"
+    ],
+    "code": "TR-261229-03-v1.0",
+    "version": "1.0",
+    "released": "2026-12-29",
+    "name": {
+      "vi": "Đại lý du lịch",
+      "en": "Travel agency",
+      "ja": "旅行代理店",
+      "ko": "여행사",
+      "zh": "旅行社",
+      "th": "บริษัทนำเที่ยว",
+      "id": "Agen perjalanan",
+      "es": "Agencia de viajes",
+      "fr": "Agence de voyages",
+      "de": "Reisebüro",
+      "pt": "Agência de viagens",
+      "ru": "Турагентство"
+    },
+    "category": "travel",
+    "pages": 4
+  },
+  {
+    "id": "travel/tr-261231-01",
+    "repo": "preview",
+    "markets": [
+      {
+        "id": "us",
+        "lang": "en"
+      },
+      {
+        "id": "de",
+        "lang": "de"
+      }
+    ],
+    "thumbs": [
+      "de",
+      "us",
+      "default"
+    ],
+    "code": "TR-261231-01-v1.0",
+    "version": "1.0",
+    "released": "2026-12-31",
+    "name": {
+      "vi": "Hostel",
+      "en": "Hostel",
+      "ja": "ホステル・ゲストハウス",
+      "ko": "호스텔",
+      "zh": "青年旅舍",
+      "th": "โฮสเทล",
+      "id": "Hostel",
+      "es": "Hostel",
+      "fr": "Auberge de jeunesse",
+      "de": "Hostel",
+      "pt": "Hostel",
+      "ru": "Хостел"
     },
     "category": "travel",
     "pages": 4
